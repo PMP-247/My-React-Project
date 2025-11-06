@@ -1,11 +1,11 @@
 import react from "react";
-import logo1 from "../assets/logo1.png";
+import Logo from "../assets/Logo.png";
 
 function About() {
  (
     <div className="w-full bg-gray 200 py-16 px-4 ">
       <div className="max-w-[1200] mx-auto grid md:grid-cols-2">
-        <img classname= " w-[500px] mx-auto my-4"  src= {logo1} alt="/"  className />
+        <img classname= " w-[500px] mx-auto my-4"  src={Logo} alt="the company"  className />
         <div className="flex flex-col justify-center">
           <h1 className="">About me</h1>
           <p className="text-red 800 font-bold">Where do we start </p>
